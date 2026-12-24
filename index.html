@@ -5,9 +5,9 @@
 <meta name="apple-itunes-app" content="app-id=6820342378">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Solrise Weather: The Weather App That Explains Every Reading | Radar, Hurricanes, Aurora, Tides</title>
-<meta name="description" content="Solrise Weather for iPhone: 24-hour and 7-day forecasts, live radar for the US, Canada, and Europe, hurricane tracking, and plain-language explanations of nearly 50 readings, from UV and air quality to aurora, tides, waves, and METAR. No ads. $2.49 a month, $14.99 a year, or $34.99 once.">
+<meta name="description" content="Solrise Weather for iPhone, iPad and Apple Watch: 24-hour and 7-day forecasts, live radar for the US, Canada, and Europe, hurricane tracking, and plain-language explanations of nearly 50 readings, from UV and air quality to aurora, tides, waves, and METAR. No ads. $2.49 a month, $14.99 a year, or $34.99 once.">
 <link rel="canonical" href="https://solriseweather.app/">
-<meta name="theme-color" content="#0b1a4a">
+<meta name="theme-color" content="#ffffff">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="assets/favicon-180.png?v=2">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 
 <script type="application/ld+json">
 {
@@ -31,10 +31,9 @@
   "@type": "MobileApplication",
   "name": "Solrise Weather",
   "alternateName": "Solrise: Weather & Storm Radar",
-  "operatingSystem": "iOS",
-  "softwareRequirements": "iOS 17.0 or later",
+  "operatingSystem": "iOS, iPadOS, watchOS",
   "applicationCategory": "WeatherApplication",
-  "description": "A weather app for iPhone with 24-hour and 7-day forecasts, live rain radar for the US, Canada, and Europe, worldwide satellite clouds, hurricane tracking, and plain-language explanations of every reading, including UV index, air quality, wind, dew point, aurora, tides, waves, and aviation METAR and TAF.",
+  "description": "A weather app for iPhone, iPad and Apple Watch with 24-hour and 7-day forecasts, live rain radar for the US, Canada, and Europe, worldwide satellite clouds, hurricane tracking, and plain-language explanations of every reading, including UV index, air quality, wind, dew point, aurora, tides, waves, and aviation METAR and TAF.",
   "url": "https://solriseweather.app/",
   "installUrl": "https://apps.apple.com/us/app/solrise-weather/id6820342378",
   "image": "https://solriseweather.app/assets/screen-today.jpg",
@@ -66,248 +65,228 @@
 <script src="assets/consent.js" defer></script>
 <script src="assets/nav.js" defer></script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/logo/mark-white.svg" alt="" width="46" height="25">Solrise</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+    <a class="brand" href="./"><img src="assets/logo/mark-orange.svg" alt="" width="40" height="22">Solrise</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"/></svg><span>Menu</span></button>
     <nav class="nav-links" id="site-nav" aria-label="Main">
-      <a href="#features">Features</a>
       <a href="#trip">Trip forecast</a>
       <a href="#storms">Storms</a>
+      <a href="#features">Features</a>
       <a href="learn/">Learn</a>
       <a href="#pricing">Pricing</a>
       <a href="support.html">Support</a>
-      <a href="press.html">Press</a>
     </nav>
   </div>
 </header>
+<p class="strip">New: Solrise is now on iPad and Apple Watch, and in Spanish. <a href="https://apps.apple.com/us/app/solrise-weather/id6820342378">Get the app</a></p>
 
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <a class="announce" href="#trip"><span class="announce-tag">New</span>Trip forecast<span aria-hidden="true">&rarr;</span></a>
-        <p class="eyebrow">Weather for iPhone</p>
-        <h1>The weather app that explains every reading.</h1>
-        <p class="lede">A clean forecast, live radar, and hurricane tracking, with a plain-language guide to every reading.</p>
-        <div class="hero-actions">
-          <a class="btn" href="https://apps.apple.com/us/app/solrise-weather/id6820342378">Download free on the App Store</a>
-          <a class="btn ghost" href="#pricing">See pricing</a>
-        </div>
-        <p class="hero-note">No ads, and no tracking in the app. Free to download, with a free forecast.</p>
-      </div>
-      <div class="phone"><img src="assets/screen-today.jpg" alt="Solrise Weather Today screen showing Denver at 67 degrees with an hourly forecast chart and 7-day forecast chart" width="620" height="1348" fetchpriority="high"></div>
+<main id="main">
+  <section class="tile hero dawn">
+    <div class="copy">
+      <h1>The weather app that explains every reading.</h1>
+      <p class="lead">Check the forecast. Tap any number to learn what it means for your day.</p>
+      <div class="go"><a class="button" href="https://apps.apple.com/us/app/solrise-weather/id6820342378">Download free</a><a class="ghost" href="#pricing">See pricing</a></div>
+      <p class="note">For iPhone, iPad and Apple Watch. No ads.</p>
+    </div>
+    <div class="lineup">
+      <figure class="ipad"><img src="assets/ipad-today.webp" width="1800" height="1350" fetchpriority="high" alt="Solrise on iPad showing Las Vegas at 36 degrees, with the next hour of rain and hourly and 7-day charts"></figure>
+      <figure class="phone"><img src="assets/screen-today.jpg" width="620" height="1348" alt="Solrise on iPhone showing Denver at 67 degrees and clear"></figure>
+      <figure class="watch"><img src="assets/watch-now.webp" width="422" height="514" alt="Solrise on Apple Watch showing Las Vegas at 47 degrees and clear"></figure>
     </div>
   </section>
 
-  <section id="trip">
-    <div class="wrap feature-row">
-      <div>
-        <p class="eyebrow">New in 2.1 &middot; Included with Premium</p>
-        <h2>Know the weather on every mile of your drive.</h2>
-        <p class="section-lede">Read for the time you reach each town, not just where you start.</p>
-        <ul class="checklist">
-          <li>Every stop, forecast for when you're there</li>
-          <li>The best time to leave, across up to 3 routes</li>
-          <li>Follow it from the road</li>
-        </ul>
-        <p class="note">Covers drives in the next 7 days. Weather can change quickly, so check again before you leave.</p>
-        <details class="more">
-          <summary>See details</summary>
-          <ul>
-            <li>Each stop shows the forecast for when you'll get there, in that place's local time.</li>
-            <li>Compares leaving now with the next 8 hours, and marks the departure that misses the worst of it.</li>
-            <li>Up to 3 routes from Apple Maps, side by side, with the calmest one marked.</li>
-            <li>Official weather alerts near your route, with when you'll be there.</li>
-            <li>Save a trip, and once you're driving it updates from where you are for the rest of the way.</li>
-            <li>A guide, not a guarantee: follow road closures and local warnings.</li>
-          </ul>
-        </details>
-      </div>
-      <div class="feature-media"><div class="phone"><img src="assets/screen-trip.jpg" alt="Solrise Trip forecast for Las Vegas to Denver: 10 hours 17 minutes, 748 miles via I-70 East, with a Winter Weather Advisory near Beaver and a Wind Advisory near Thompson" width="620" height="1348" loading="lazy"></div></div>
+  <section id="trip" class="tile big day">
+    <div class="copy">
+      <h2>The weather on every mile.</h2>
+      <p class="lead">Trip forecast shows what you’ll drive through, for the time you reach each town. It finds the best time to leave, too.</p>
+      <div class="go"><a class="ghost" href="#trip-details">How it works</a></div>
     </div>
+    <figure class="ipad"><img src="assets/ipad-trip.webp" width="1800" height="1350" loading="lazy" alt="Trip forecast on iPad for Las Vegas to Denver: 10 hours 24 minutes, good driving weather, with the route on a map"></figure>
   </section>
 
-  <section id="features">
-    <div class="wrap">
-      <h2>Everything you check the weather for.</h2>
-      <p class="section-lede">Built on Apple Weather and official data from NOAA, NASA, and the National Weather Service.</p>
-      <div class="tiles">
-        <div class="tile"><h3>Hourly and 7-day</h3><p>Clear charts for the next 24 hours and the week ahead.</p></div>
-        <div class="tile"><h3>Next-hour rain</h3><p>Minute by minute, so you know when it starts and stops.</p></div>
-        <div class="tile"><h3>Severe alerts</h3><p>Official warnings with what to do. Always free.</p></div>
-        <div class="tile"><h3>Air quality and UV</h3><p>What each level means for your health.</p></div>
-        <div class="tile"><h3>Make Today yours</h3><p>Nearly 50 cards. Press and hold to move, add, or remove.</p></div>
-        <div class="tile"><h3>Every place you care about</h3><p>Here, Home, and saved cities, each on its own clock, plus widgets for any of them.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="storms">
-    <span id="hurricanes" class="anchor" aria-hidden="true"></span>
-    <span id="radar" class="anchor" aria-hidden="true"></span>
-    <div class="wrap feature-row flip">
-      <div>
-        <p class="eyebrow">Included with Premium</p>
+  <div class="pairs">
+    <section id="storms" class="tile half dark">
+      <span id="hurricanes" class="anchor"></span><span id="radar" class="anchor"></span>
+      <div class="copy">
         <h2>See storms coming.</h2>
-        <p class="section-lede">Live maps from the agencies that run the radars, satellites, and hurricane center.</p>
-        <ul class="checklist">
-          <li>Live radar for the US, Canada, and Europe</li>
-          <li>Satellite clouds worldwide, plus fronts</li>
-          <li>Every hurricane with its cone, track, and warnings</li>
+        <p class="lead">Live radar, satellite clouds, and every hurricane with its cone and track.</p>
+        <div class="go"><a class="ghost" href="#map-details">What’s on the map</a></div>
+      </div>
+      <figure class="phone"><img src="assets/screen-storms.jpg" width="620" height="1348" loading="lazy" alt="The Solrise map showing Hurricane Simon off Mexico with its forecast cone, track and coastal warnings"></figure>
+    </section>
+    <section class="tile half pale">
+      <div class="copy">
+        <h2>Know what it means.</h2>
+        <p class="lead">Every reading has a guide in plain words, with tips for your day.</p>
+        <div class="go"><a class="ghost" href="#learn">Read a guide</a></div>
+      </div>
+      <figure class="phone"><img src="assets/screen-wind.jpg" width="620" height="1348" loading="lazy" alt="The wind guide: 3 miles per hour, light air, where it sits on the wind scale and what it means for you"></figure>
+    </section>
+    <section id="watch" class="tile half day">
+      <div class="copy">
+        <h2>On your wrist.</h2>
+        <p class="lead">The weather now, official alerts, and the hours ahead on Apple Watch.</p>
+        <div class="go"><a class="ghost" href="#pricing">See what’s included</a></div>
+      </div>
+      <div class="watches"><figure class="watch"><img src="assets/watch-hourly.webp" width="422" height="514" loading="lazy" alt="The next 12 hours in Las Vegas on Apple Watch"></figure><figure class="watch"><img src="assets/watch-days.webp" width="422" height="514" loading="lazy" alt="The 10-day forecast on Apple Watch"></figure></div>
+    </section>
+    <section id="sky" class="tile half dusk">
+      <div class="copy">
+        <h2>Look up tonight.</h2>
+        <p class="lead">See how strong the aurora is, and how far south it may reach.</p>
+        <div class="go"><a class="ghost" href="learn/kp-index-aurora.html">About the aurora</a></div>
+      </div>
+      <figure class="phone"><img src="assets/screen-aurora.jpg" width="620" height="1348" loading="lazy" alt="The aurora forecast: Kp 2.3, quiet, with the aurora staying near the poles"></figure>
+    </section>
+  </div>
+
+  <section id="features" class="tile">
+    <div class="copy">
+      <h2>Your day, card by card.</h2>
+      <p class="lead">Nearly 50 cards. Press and hold to add, move or remove them.</p>
+    </div>
+    <div class="wrap"><ul class="icons">
+      <li><i><img src="assets/icons/clear-day.webp" width="192" height="192" alt="" loading="lazy"></i><b>Forecast</b><span>The next 24 hours and 7 days</span></li>
+      <li><i><img src="assets/icons/rain.webp" width="192" height="192" alt="" loading="lazy"></i><b>Next-hour rain</b><span>When it starts and stops</span></li>
+      <li><i><img src="assets/icons/thunderstorms-day.webp" width="192" height="192" alt="" loading="lazy"></i><b>Severe alerts</b><span>Official warnings, always free</span></li>
+      <li><i><img src="assets/icons/sun-hot.webp" width="192" height="192" alt="" loading="lazy"></i><b>UV index</b><span>How strong the sun is</span></li>
+      <li><i><img src="assets/icons/wind.webp" width="192" height="192" alt="" loading="lazy"></i><b>Wind</b><span>Speed, gusts and direction</span></li>
+      <li><i><img src="assets/icons/thermometer-sun.webp" width="192" height="192" alt="" loading="lazy"></i><b>Feels like</b><span>Heat, chill and humidity</span></li>
+      <li><i><img src="assets/icons/sunrise.webp" width="192" height="192" alt="" loading="lazy"></i><b>Sun</b><span>Daylight and golden hour</span></li>
+      <li><i><img src="assets/icons/moon-full.webp" width="192" height="192" alt="" loading="lazy"></i><b>Moon</b><span>Phases and moonrise</span></li>
+      <li><i><img src="assets/icons/snow.webp" width="192" height="192" alt="" loading="lazy"></i><b>Snow</b><span>What’s on the way</span></li>
+      <li><i><img src="assets/icons/hurricane.webp" width="192" height="192" alt="" loading="lazy"></i><b>Hurricanes</b><span>When one is near your city</span></li>
+    </ul></div>
+  </section>
+
+  <section id="more" class="tile pale">
+    <div class="copy">
+      <h2>Go beyond the forecast.</h2>
+      <p class="lead">For sailors, pilots, anglers and the curious. Included with Premium.</p>
+    </div>
+    <div class="wrap"><dl class="facts">
+      <div><dt>Tides</dt><dd>The next high and low, and where the water is now</dd></div>
+      <div><dt>Ocean</dt><dd>Waves, swell and water temperature</dd></div>
+      <div><dt>Rivers</dt><dd>Water levels, and how close they are to flooding</dd></div>
+      <div><dt>Earthquakes</dt><dd>Recent quakes near you</dd></div>
+      <div><dt>Aviation</dt><dd>METAR and TAF airport reports, decoded</dd></div>
+      <div><dt>Storm risk</dt><dd>The severe storm outlook for the days ahead</dd></div>
+      <div><dt>Weeks ahead</dt><dd>NOAA’s long-range outlooks</dd></div>
+      <div><dt>Forecaster’s notes</dt><dd>What your local weather office expects</dd></div>
+    </dl>
+    <p class="note">Much of this comes from US agencies, so it covers the US.</p></div>
+  </section>
+
+  <section id="learn" class="tile dawn">
+    <div class="copy">
+      <h2>Curious? Start here.</h2>
+      <p class="lead">Free guides to the numbers in every forecast.</p>
+      <div class="go"><a class="button" href="learn/">See all 10 guides</a></div>
+    </div>
+    <div class="wrap"><ul class="guides">
+      <li><a href="learn/chance-of-rain.html">What a 40% chance of rain means</a></li>
+      <li><a href="learn/uv-index.html">UV index explained</a></li>
+      <li><a href="learn/dew-point.html">What is dew point?</a></li>
+      <li><a href="learn/air-quality-index.html">Air quality, level by level</a></li>
+    </ul></div>
+  </section>
+
+  <section id="pricing" class="tile">
+    <div class="copy">
+      <h2>Start free.</h2>
+      <p class="lead">Go Premium when you want more. One plan with everything.</p>
+    </div>
+    <div class="wrap"><div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="cost">$0</p>
+        <ul>
+          <li>Forecasts and next-hour rain</li>
+          <li>Severe weather alerts</li>
+          <li>Every reading explained</li>
+          <li>Your location plus 2 cities</li>
+          <li>Small Home Screen widget</li>
+          <li>Apple Watch: now, alerts and the next 12 hours</li>
         </ul>
-        <p class="note">A Hurricanes card shows up free when a storm is within about 1,200 miles of your city.</p>
-        <details class="more">
-          <summary>See details</summary>
-          <ul>
-            <li>Rain radar for the last 90 minutes across the US (NOAA), Canada (Environment Canada), and Europe (EUMETNET's network of about 150 radars in 30 countries). It starts playing the moment you open it.</li>
-            <li>Satellite clouds anywhere in the world over the last 3 hours, from NASA and NOAA.</li>
-            <li>Fronts: NOAA's national forecast chart, with cold and warm fronts, highs and lows, and where rain and snow are expected over the next three days.</li>
-            <li>Every hurricane and tropical storm in the Atlantic, Gulf of Mexico, Caribbean, and Eastern and Central Pacific, with the 5-day cone, track, and expected positions.</li>
-            <li>Coastal watches and warnings in their official colors, plus top winds, gusts, pressure, heading, and distance from you.</li>
-            <li>Where each storm sits on the Saffir-Simpson scale, what the cone means and doesn't, and the official advisory a tap away. Updates as each new advisory comes out.</li>
-            <li>Color legends for every map, in your units.</li>
-          </ul>
-        </details>
       </div>
-      <div class="feature-media"><div class="phone"><img src="assets/screen-storms.jpg" alt="Solrise radar map showing Hurricane Simon off Mexico with its forecast cone, track, forecast positions, and coastal watches, with chips for Tropical Storm Trudy and Hurricane Simon" width="620" height="1348" loading="lazy"></div></div>
-    </div>
-  </section>
-
-  <section id="learn">
-    <div class="wrap feature-row">
-      <div>
-        <p class="eyebrow">In every reading</p>
-        <h2>Learn what every number means.</h2>
-        <p class="section-lede">Tap any reading for a plain-language guide. No meteorology degree needed.</p>
-        <ul class="checklist">
-          <li>Where today sits on the real scale</li>
-          <li>What it feels like, in plain words</li>
-          <li>What it means for your day</li>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <dl class="ways">
+          <div><dt>Yearly</dt><dd><strong>$14.99</strong><span>7 days free for new subscribers</span></dd></div>
+          <div><dt>Monthly</dt><dd><strong>$2.49</strong><span>Cancel anytime</span></dd></div>
+          <div><dt>Lifetime</dt><dd><strong>$34.99</strong><span>Pay once</span></dd></div>
+        </dl>
+        <p class="incl">Everything in Free, plus:</p>
+        <ul>
+          <li>Live radar, satellite and fronts</li>
+          <li>Hurricane tracking</li>
+          <li>Trip forecast</li>
+          <li>Full guides with advice</li>
+          <li>Aurora, tides, ocean and aviation</li>
+          <li>Every widget, unlimited cities</li>
+          <li>Apple Watch: next-hour rain and 10 days</li>
         </ul>
-        <div class="guide-links">
-          <p class="guide-links-title">Free guides to read now</p>
-          <a href="learn/dew-point.html">What is dew point?</a>
-          <a href="learn/uv-index.html">UV index explained</a>
-          <a href="learn/chance-of-rain.html">What a 40% chance of rain means</a>
-          <a href="learn/kp-index-aurora.html">Kp index and the aurora</a>
-          <a class="all" href="learn/">See all 10 guides</a>
-        </div>
       </div>
-      <div class="feature-media"><div class="phone"><img src="assets/screen-wind.jpg" alt="Solrise wind guide showing 3 mph, Light air on the Beaufort wind scale, and advice lenses for everyday, outdoors, and flying" width="620" height="1348" loading="lazy"></div></div>
+    </div>
+    <p class="note">Subscriptions renew automatically until cancelled in your Apple ID settings. Cancel at least 24 hours before a renewal or the end of the trial to avoid being charged. Have a promo code? Redeem it in the app under Settings. See our <a href="terms.html">Terms of Use</a> and <a href="privacy.html">Privacy Policy</a>.</p></div>
+  </section>
+
+  <section class="tile dusk promise">
+    <div class="copy">
+      <h2>Your location stays yours.</h2>
+      <p class="lead">Solrise uses it to get your weather. It’s never sold.</p>
+      <div class="go"><a class="ghost" href="privacy.html">Read the privacy policy</a></div>
+    </div>
+    <div class="wrap"><dl><div><dt>No ads</dt><dd>In Free or Premium.</dd></div><div><dt>No tracking</dt><dd>The app doesn’t follow what you do.</dd></div><div><dt>Your choice</dt><dd>Skip location and add cities by search.</dd></div></dl></div>
+  </section>
+
+  <section id="faq" class="tile">
+    <div class="copy"><h2>Questions?</h2></div>
+    <div class="wrap narrow">
+      <details id="trip-details"><summary>How does Trip forecast work?</summary><ul><li>Each stop shows the forecast for when you’ll get there, in that place’s local time.</li><li>It compares leaving now with the next 8 hours and marks the best departure.</li><li>You can compare up to 3 routes from Apple Maps.</li><li>It shows official weather alerts near your route.</li><li>Save a trip and it updates from where you are as you drive.</li></ul><p>It’s included with Premium and works for drives in the next 7 days. Weather can change quickly, so check again before you leave, and follow road closures and local warnings.</p></details>
+      <details id="map-details"><summary>What can I see on the map?</summary><ul><li>Rain radar for the last 90 minutes in the US, Canada and most of Europe.</li><li>Satellite clouds worldwide for the last 3 hours.</li><li>Fronts, highs and lows for the lower 48 states, for the next three days.</li><li>Active hurricanes and tropical storms, with their forecast cone, track and coastal warnings.</li></ul><p>The map is included with Premium. A Hurricanes card shows up free when a storm is within about 1,200 miles of your city.</p></details>
+      <details><summary>Is Solrise free?</summary><p>Yes. The forecast, alerts, the small widget and every core reading are free, with no ads. Premium adds live maps, hurricane tracking, Trip forecast, full guides and more.</p></details>
+      <details><summary>Which devices does it work on?</summary><p>iPhone with iOS 17 or later, iPad with iPadOS 17 or later, and Apple Watch with watchOS 11 or later. The app is in English and Spanish.</p></details>
+      <details><summary>Does Solrise work outside the US?</summary><p>Yes. The forecast, current conditions, UV and every core reading work worldwide, and so do satellite clouds, aurora and earthquakes. Rain radar covers the US, Canada and most of Europe. Many specialist readings come from US agencies, so they cover the US.</p></details>
+      <details><summary>Which hurricanes does Solrise track?</summary><p>Every storm the National Hurricane Center tracks: hurricanes, tropical storms and tropical depressions in the Atlantic, Gulf of Mexico, Caribbean, and Eastern and Central Pacific.</p></details>
+      <details><summary>Where does the weather data come from?</summary><p>Forecasts, current conditions and alerts come from Apple Weather. US radar, air quality, hurricanes, tides, ocean conditions, aviation reports, aurora and outlooks come from NOAA and the National Weather Service. Canadian radar comes from Environment and Climate Change Canada, European radar from EUMETNET OPERA, satellite imagery from NASA and NOAA, and earthquakes from the US Geological Survey.</p></details>
+      <details><summary>How does the price compare?</summary><p>US App Store prices, checked October 2026. Each app offers different features, so compare what matters to you.</p><div class="table-wrap"><table><thead><tr><th scope="col">App</th><th scope="col">Monthly</th><th scope="col">Yearly</th><th scope="col">Lifetime</th></tr></thead><tbody><tr><td><strong>Solrise</strong></td><td><strong>$2.49</strong></td><td><strong>$14.99</strong></td><td><strong>$34.99</strong></td></tr><tr><td>Mercury Weather</td><td>$2.99</td><td>$14.99</td><td>$59.99</td></tr><tr><td>Hello Weather</td><td>$1.99</td><td>$19.99</td><td>$99.99</td></tr></tbody></table></div></details>
     </div>
   </section>
 
-  <section id="more">
-    <span id="sky" class="anchor" aria-hidden="true"></span>
-    <div class="wrap">
-      <p class="eyebrow">Included with Premium</p>
-      <h2>Go deeper than the forecast.</h2>
-      <p class="section-lede">The specialist data other apps leave out, each with its own guide. Much of it comes from US agencies, so it covers the US.</p>
-      <div class="tiles four">
-        <div class="tile"><h3>Aurora</h3><p>The Kp index and how far south the lights may reach.</p></div>
-        <div class="tile"><h3>Tides</h3><p>Next high and low, and where the water is now.</p></div>
-        <div class="tile"><h3>Ocean</h3><p>Waves, swell, and water temperature from NOAA buoys.</p></div>
-        <div class="tile"><h3>Rivers</h3><p>River levels and how close they are to flooding.</p></div>
-        <div class="tile"><h3>Earthquakes</h3><p>Recent quakes nearby, from the USGS.</p></div>
-        <div class="tile"><h3>Aviation</h3><p>Flight category, METAR, and TAF, decoded.</p></div>
-        <div class="tile"><h3>Outlooks</h3><p>Severe storm risk, and the weeks ahead from NOAA.</p></div>
-        <div class="tile"><h3>Forecaster's notes</h3><p>Your local NWS office explains what they expect.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <div class="wrap">
-      <h2>Start free. Go Premium when you want more.</h2>
-      <p class="section-lede">One plan with everything. No tiers, no add-ons, no ads.</p>
-      <div class="plans">
-        <div class="card plan">
-          <h3>Free</h3>
-          <div class="price">$0</div>
-          <ul class="checklist">
-            <li>Forecasts and next-hour rain</li>
-            <li>Severe weather alerts</li>
-            <li>Every reading explained</li>
-            <li>Your location plus 2 cities</li>
-            <li>Small Home Screen widget</li>
-          </ul>
-        </div>
-        <div class="card plan featured">
-          <h3>Premium</h3>
-          <div class="billing" role="list">
-            <div class="bill best" role="listitem">
-              <div><strong>Yearly</strong><span class="pill">Most popular</span><small>7 days free. Save $14.89 a year vs monthly.</small></div>
-              <div class="amount">$14.99<small>/ year</small></div>
-            </div>
-            <div class="bill" role="listitem">
-              <div><strong>Monthly</strong><small>Cancel anytime.</small></div>
-              <div class="amount">$2.49<small>/ month</small></div>
-            </div>
-            <div class="bill" role="listitem">
-              <div><strong>Lifetime</strong><small>Pay once. No subscription.</small></div>
-              <div class="amount">$34.99<small>once</small></div>
-            </div>
-          </div>
-          <p class="plan-includes">Everything in Free, plus:</p>
-          <ul class="checklist">
-            <li>Live radar, satellite, and fronts</li>
-            <li>Hurricane tracking</li>
-            <li>Trip forecast for your drives</li>
-            <li>Full guides with everyday, outdoors, and flying advice</li>
-            <li>Aurora, tides, ocean, aviation, and more</li>
-            <li>Every widget and unlimited cities</li>
-          </ul>
-        </div>
-      </div>
-
-      <details class="more compare">
-        <summary>How we compare</summary>
-        <p>US App Store prices, checked October 2026. Each app offers different features, so compare what matters to you.</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>App</th><th>Monthly</th><th>Yearly</th><th>Lifetime</th></tr></thead>
-            <tbody>
-              <tr><td><strong>Solrise Weather</strong></td><td><strong>$2.49</strong></td><td><strong>$14.99</strong></td><td><strong>$34.99</strong></td></tr>
-              <tr><td>Mercury Weather</td><td>$2.99</td><td>$14.99</td><td>$59.99</td></tr>
-              <tr><td>Hello Weather</td><td>$1.99</td><td>$19.99</td><td>$99.99</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </details>
-
-      <p class="fine-print">Not built yet: an Apple Watch app and rain notifications. When they arrive, they're included in Premium at no extra cost.</p>
-      <p class="fine-print">Subscriptions renew automatically until cancelled in your Apple ID settings. Cancel at least 24 hours before a renewal or the end of the trial to avoid being charged. Have a promo code? Redeem it in the app under Settings. See our <a href="terms.html">Terms of Use</a> and <a href="privacy.html">Privacy Policy</a>.</p>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="wrap">
-      <h2>Questions</h2>
-      <details><summary>How far ahead does Trip forecast work?</summary><p>Trip forecast is included with Premium. It works for drives in the next 7 days, as far ahead as hourly forecasts reach. Weather can change quickly, especially days out, so treat it as a guide, check again before you leave, and follow road closures and local warnings.</p></details>
-      <details><summary>Is Solrise free?</summary><p>Yes. The forecast, alerts, the small widget, and every core reading are free, with no ads. Premium adds live radar and maps, hurricane tracking, full guides, aurora, tides, ocean conditions, aviation, and unlimited cities.</p></details>
-      <details><summary>Where does the weather data come from?</summary><p>Forecasts, current conditions, and alerts come from Apple Weather. US radar, air quality, hurricanes, tides, ocean conditions, aviation reports, aurora, and outlooks come from NOAA and the National Weather Service, Canadian radar from Environment and Climate Change Canada, European radar from EUMETNET OPERA, satellite imagery from NASA and NOAA, and earthquakes from the US Geological Survey. Every page in the app names its source.</p></details>
-      <details><summary>Does Solrise work outside the US?</summary><p>Yes. The forecast, current conditions, UV, and every core reading come from Apple Weather and work worldwide, and so do satellite clouds, aurora, and earthquakes. Rain radar covers the US, Canada, and most of Europe. Many of the specialist readings come from US government agencies, so they cover the US. Cards without data for your area stay out of your way, and the radar says when a map doesn't cover it.</p></details>
-      <details><summary>Which hurricanes does Solrise track?</summary><p>Every storm the National Hurricane Center tracks: hurricanes, tropical storms, and tropical depressions in the Atlantic, Gulf of Mexico, Caribbean, and Eastern and Central Pacific. They appear on the radar map automatically while they're active.</p></details>
-      <details><summary>Is there a lifetime option?</summary><p>Yes. $34.99 once unlocks Premium for good, with no subscription. Prefer flexibility? Premium is also $2.49 a month.</p></details>
-      <details><summary>What do you do with my location?</summary><p>Only fetch weather for it. It stays on your iPhone and is never sold. See our <a href="privacy.html">privacy policy</a>.</p></details>
+  <section class="tile dawn">
+    <div class="copy">
+      <h2>See what tomorrow brings.</h2>
+      <p class="lead">Free to download for iPhone, iPad and Apple Watch.</p>
+      <div class="go"><a class="button" href="https://apps.apple.com/us/app/solrise-weather/id6820342378">Download free</a><a class="ghost" href="support.html">Get support</a></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 CV Management Solutions, LLC. Weather data: Apple Weather, NOAA, NASA, USGS, Environment Canada, EUMETNET OPERA. Icons: Meteocons by Bas Milius (MIT).</span>
     <nav aria-label="Footer">
       <a href="learn/">Learn</a>
       <a href="press.html">Press</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-
       <a href="terms.html">Terms</a>
     </nav>
+    <p>&copy; 2026 CV Management Solutions, LLC. Weather data: Apple Weather, NOAA, NASA, USGS, Environment Canada, EUMETNET OPERA. Icons: Meteocons by Bas Milius (MIT). iPhone, iPad, Apple Watch and App Store are trademarks of Apple Inc.</p>
+    <p class="studio"><a href="https://www.proviewstudio.com" target="_blank" rel="noopener">A Proview Studio project</a></p>
   </div>
 </footer>
+<script>
+  // "How it works" links open the matching question.
+  function openTarget() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+</script>
 </body>
 </html>

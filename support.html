@@ -7,13 +7,13 @@
 <title>Support | Solrise Weather</title>
 <meta name="description" content="Help with Solrise Weather: location, radar, Premium, restoring purchases, units, and contacting support.">
 <link rel="canonical" href="https://solriseweather.app/support.html">
-<meta name="theme-color" content="#0b1a4a">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="assets/favicon-180.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,6 +24,7 @@
     { "@type": "Question", "name": "Why doesn't rain radar show where I am?", "acceptedAnswer": { "@type": "Answer", "text": "Rain radar covers the US, Alaska, Hawaii, Puerto Rico, and Guam (NOAA), Canada (Environment Canada), and most of Europe (EUMETNET OPERA). Elsewhere, the radar says so, and Satellite still shows clouds anywhere in the world." } },
     { "@type": "Question", "name": "How do I redeem a promo code?", "acceptedAnswer": { "@type": "Answer", "text": "In Solrise, open Settings and tap Redeem a code, or tap Redeem code on the Upgrade screen. You can also redeem it in the App Store." } },
     { "@type": "Question", "name": "How does the free trial work?", "acceptedAnswer": { "@type": "Answer", "text": "New yearly subscribers get 7 days free. Cancel at least 24 hours before the trial ends and you won't be charged." } },
+    { "@type": "Question", "name": "How does Trip forecast work?", "acceptedAnswer": { "@type": "Answer", "text": "Tap the car button on the Today screen, choose a start and destination, and Solrise shows the weather you'll drive through for when you reach each town, plus the best time to leave. Trips can be planned up to 7 days ahead. Trip forecast is part of Premium." } },
     { "@type": "Question", "name": "How do I cancel my subscription?", "acceptedAnswer": { "@type": "Answer", "text": "Subscriptions are managed by Apple: iPhone Settings, your name, Subscriptions, Solrise Weather." } }
   ]
 }
@@ -50,40 +51,83 @@
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/logo/mark-white.svg" alt="" width="46" height="25">Solrise</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+    <a class="brand" href="./"><img src="assets/logo/mark-orange.svg" alt="" width="40" height="22">Solrise</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"/></svg><span>Menu</span></button>
     <nav class="nav-links" id="site-nav" aria-label="Main">
-      <a href="./#features">Features</a>
       <a href="./#trip">Trip forecast</a>
       <a href="./#storms">Storms</a>
+      <a href="./#features">Features</a>
       <a href="learn/">Learn</a>
       <a href="./#pricing">Pricing</a>
       <a href="support.html">Support</a>
-      <a href="press.html">Press</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap doc">
-  <h1>Support</h1>
-  <p>Need help with Solrise Weather? Most answers are below. If not, email <a href="mailto:cuadventuresllc@gmail.com">cuadventuresllc@gmail.com</a> and we'll get back to you.</p>
+<main>
+  <section class="page-hero dawn">
+    <div class="copy">
+      <h1>Solrise Support</h1>
+      <p class="lead">What do you need help with?</p>
+    </div>
+    <div class="wrap"><ul class="topics">
+      <li><a href="#purchases"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v11H4zM4 11h16M7 15h4"/></svg>Purchases and Premium</a></li>
+      <li><a href="#maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Location and maps</a></li>
+      <li><a href="#trips"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16v-4l2-5h10l2 5v4zM5 12h14M7 16v2M17 16v2"/></svg>Trip forecast</a></li>
+      <li><a href="#devices"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="12" height="15" rx="2"/><rect x="17" y="10" width="5" height="7" rx="1.500"/></svg>iPad, Watch and Spanish</a></li>
+      <li><a href="#cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Cards and data</a></li>
+    </ul></div>
+  </section>
 
-  <h2>Common questions</h2>
-  <details><summary>How do I restore my purchase?</summary><p>Open Settings in Solrise, tap Upgrade to Premium, then Restore. Purchases are tied to your Apple ID, so sign in with the same Apple ID you bought with.</p></details>
-  <details><summary>How do I redeem a promo code?</summary><p>In Solrise, open Settings and tap Redeem a code, or tap Redeem code at the bottom of the Upgrade screen. Enter the code and Premium unlocks right away. You can also redeem a code in the App Store: tap your profile picture, then Redeem Gift Card or Code.</p></details>
-  <details><summary>How does the free trial work?</summary><p>New yearly subscribers get 7 days free. You won't be charged if you cancel at least 24 hours before the trial ends. After that, the yearly plan renews at $14.99 a year until you cancel. See the <a href="terms.html">Terms of Use</a> for details.</p></details>
-  <details><summary>What does Lifetime include?</summary><p>Everything in Premium, paid once. It never renews, there's nothing to cancel, and it's tied to your Apple ID, so it comes with you to a new iPhone (tap Restore if it doesn't appear on its own).</p></details>
-  <details><summary>How do I cancel my subscription?</summary><p>Subscriptions are managed by Apple: open iPhone Settings, tap your name, then Subscriptions, then Solrise Weather. Lifetime purchases never renew, so there's nothing to cancel.</p></details>
-  <details><summary>Why is my location wrong or missing?</summary><p>Open iPhone Settings, then Solrise, then Location, and choose While Using the App. You can also add any city by tapping the search button on the Today screen.</p></details>
-  <details><summary>Why doesn't rain radar show where I am?</summary><p>Rain radar covers the US, Alaska, Hawaii, Puerto Rico, and Guam (NOAA), Canada (Environment Canada), and most of Europe (EUMETNET OPERA). Elsewhere, the radar map says so, and the Satellite layer still shows clouds anywhere in the world.</p></details>
-  <details><summary>Why don't I see any hurricanes on the map?</summary><p>Storms only appear while the National Hurricane Center is tracking an active one in the Atlantic, Gulf of Mexico, Caribbean, or Eastern or Central Pacific. Most of the year there are none. When one forms, it shows up on the radar map on its own.</p></details>
-  <details><summary>How do I switch to Celsius or km/h?</summary><p>Open Settings in Solrise and turn on Metric units.</p></details>
-  <details><summary>How do I change or reorder the cards on Today?</summary><p>Press and hold any card on Today to start editing, then drag cards into your own order, tap minus to remove one, or tap plus to add one. Tap Done when you finish. You can also open Settings, then Customize Today.</p></details>
-  <details><summary>Why don't I see tides, storm outlook, or snow level?</summary><p>Some data only exists in certain places: tides need a nearby NOAA tide station, waves need a nearby NOAA buoy, the severe storm outlook covers the lower 48 US states, and snow level, river levels, air quality, and the forecasters' notes cover the US. Solrise only shows a card when there's real data for that place.</p></details>
-  <details><summary>Where does the weather data come from?</summary><p>Forecasts, current conditions, and alerts come from Apple Weather. US radar, air quality, hurricanes, tides, ocean conditions, aviation reports, aurora, and outlooks come from NOAA and the National Weather Service, Canadian radar from Environment and Climate Change Canada, European radar from EUMETNET OPERA, satellite imagery from NASA and NOAA, and earthquakes from the US Geological Survey. Each guide in the app names its source at the bottom.</p></details>
+  <div class="wrap narrow">
+    <section id="purchases" class="topic">
+      <h2>Purchases and Premium</h2>
+      <details><summary>How do I restore my purchase?</summary><p>Open Settings in Solrise, tap Upgrade to Premium, then Restore. Purchases are tied to your Apple ID, so sign in with the same Apple ID you bought with.</p></details>
+      <details><summary>How do I redeem a promo code?</summary><p>In Solrise, open Settings and tap Redeem a code, or tap Redeem code at the bottom of the Upgrade screen. Enter the code and Premium unlocks right away. You can also redeem a code in the App Store: tap your profile picture, then Redeem Gift Card or Code.</p></details>
+      <details><summary>How does the free trial work?</summary><p>New yearly subscribers get 7 days free. You won't be charged if you cancel at least 24 hours before the trial ends. After that, the yearly plan renews at $14.99 a year until you cancel. See the <a href="terms.html">Terms of Use</a> for details.</p></details>
+      <details><summary>What does Lifetime include?</summary><p>Everything in Premium, paid once. It never renews, there's nothing to cancel, and it's tied to your Apple ID, so it comes with you to a new iPhone (tap Restore if it doesn't appear on its own).</p></details>
+      <details><summary>How do I cancel my subscription?</summary><p>Subscriptions are managed by Apple: open iPhone Settings, tap your name, then Subscriptions, then Solrise Weather. Lifetime purchases never renew, so there's nothing to cancel.</p></details>
+    </section>
 
-  <h2>Contact</h2>
-  <p>Email <a href="mailto:cuadventuresllc@gmail.com">cuadventuresllc@gmail.com</a>. Please include your iPhone model, iOS version, and the city you were viewing if something looks wrong.</p>
+    <section id="maps" class="topic">
+      <h2>Location and maps</h2>
+      <details><summary>Why is my location wrong or missing?</summary><p>Open iPhone Settings, then Solrise, then Location, and choose While Using the App. You can also add any city by tapping the search button on the Today screen.</p></details>
+      <details><summary>Why doesn't rain radar show where I am?</summary><p>Rain radar covers the US, Alaska, Hawaii, Puerto Rico, and Guam (NOAA), Canada (Environment Canada), and most of Europe (EUMETNET OPERA). Elsewhere, the radar map says so, and the Satellite layer still shows clouds anywhere in the world.</p></details>
+      <details><summary>Why don't I see any hurricanes on the map?</summary><p>Storms only appear while the National Hurricane Center is tracking an active one in the Atlantic, Gulf of Mexico, Caribbean, or Eastern or Central Pacific. Most of the year there are none. When one forms, it shows up on the radar map on its own.</p></details>
+    </section>
+
+    <section id="trips" class="topic">
+      <h2>Trip forecast</h2>
+      <details><summary>How does Trip forecast work?</summary><p>Tap the car button on the Today screen, choose where you're starting and where you're going, and Solrise shows the weather you'll drive through for when you reach each town, plus the best time to leave. Trips can be planned up to 7 days ahead. Trip forecast is part of Premium.</p></details>
+      <details><summary>Where are my saved trips?</summary><p>Saved trips appear when you open Trip forecast, and they're stored only on your iPhone. Open one to check it again or follow it while you drive. Slide a trip left, or press and hold it, to remove it.</p></details>
+      <details><summary>Should I use Trip forecast while driving?</summary><p>No. Set up your trip before you leave, or have a passenger check it. Trip forecast estimates weather along the route, not traffic or road conditions, so check official road information too.</p></details>
+    </section>
+
+    <section id="devices" class="topic">
+      <h2>iPad, Watch and Spanish</h2>
+      <details><summary>Does Solrise work on iPad?</summary><p>Yes. On iPad, your cities are in a sidebar, Today spreads into columns, and Radar and Trip forecast use the whole screen. It works in portrait and landscape, and in Split View. Your purchase covers iPad too.</p></details>
+      <details><summary>How do I get Solrise on Apple Watch?</summary><p>The Watch app installs with the iPhone app. If it isn't on your Watch, open the Watch app on your iPhone, find Solrise, and tap Install. Your saved cities, units, and language come over from your iPhone. To add a complication, press and hold your watch face, tap Edit, and choose Solrise.</p></details>
+      <details><summary>What's free on Apple Watch?</summary><p>Current conditions, the next 12 hours, and severe alerts for your location and 2 saved cities, plus the temperature complication. Premium adds the 10-day forecast, next-hour rain, all your cities, and the other complications. Premium you bought on iPhone works on your Watch.</p></details>
+      <details><summary>Can I use Solrise in Spanish?</summary><p>Yes. Solrise follows your iPhone's language. To pick one just for Solrise, open Settings in Solrise, tap Language, choose English or Espa&ntilde;ol, then close and reopen the app. Official alert text and aviation reports stay in English, as issued.</p></details>
+    </section>
+
+    <section id="cards" class="topic">
+      <h2>Cards and data</h2>
+      <details><summary>How do I switch to Celsius or km/h?</summary><p>Open Settings in Solrise and turn on Metric units.</p></details>
+      <details><summary>How do I change or reorder the cards on Today?</summary><p>Press and hold any card on Today to start editing, then drag cards into your own order, tap minus to remove one, or tap plus to add one. Tap Done when you finish. You can also open Settings, then Customize Today.</p></details>
+      <details><summary>Why don't I see tides, storm outlook, or snow level?</summary><p>Some data only exists in certain places: tides need a nearby NOAA tide station, waves need a nearby NOAA buoy, the severe storm outlook covers the lower 48 US states, and snow level, river levels, air quality, and the forecasters' notes cover the US. Solrise only shows a card when there's real data for that place.</p></details>
+      <details><summary>Where does the weather data come from?</summary><p>Forecasts, current conditions, and alerts come from Apple Weather. US radar, air quality, hurricanes, tides, ocean conditions, aviation reports, aurora, and outlooks come from NOAA and the National Weather Service, Canadian radar from Environment and Climate Change Canada, European radar from EUMETNET OPERA, satellite imagery from NASA and NOAA, and earthquakes from the US Geological Survey. Each guide in the app names its source at the bottom.</p></details>
+    </section>
+  </div>
+
+  <section id="contact" class="tile day contact">
+    <div class="copy">
+      <h2>Still stuck?</h2>
+      <p class="lead">Email us and we’ll get back to you. If something looks wrong, include your device, its iOS version and the city you were viewing.</p>
+      <div class="go"><a class="button" href="mailto:cuadventuresllc@gmail.com">Email support</a></div>
+      <p class="note">cuadventuresllc@gmail.com</p>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -98,6 +142,7 @@
 
       <a href="terms.html">Terms</a>
     </nav>
+    <p class="studio"><a href="https://www.proviewstudio.com" target="_blank" rel="noopener">A Proview Studio project</a></p>
   </div>
 </footer>
 </body>
