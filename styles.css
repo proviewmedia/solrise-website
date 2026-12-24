@@ -226,6 +226,8 @@ footer { padding: 40px 0 56px; color: var(--muted); font-size: 14px; border-top:
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
 footer a { color: var(--muted); }
 footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+footer .studio { flex-basis: 100%; margin: 0; }
+footer .studio a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 860px) {
   .hero .wrap, .feature-row { grid-template-columns: 1fr; gap: 32px; }
